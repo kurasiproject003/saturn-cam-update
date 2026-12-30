@@ -1,0 +1,12 @@
+{
+  "versionCode": 18,
+  "versionName": "v2.0.18 (V2 r18)",
+  "downloadUrl": "https://github.com/kurasiproject003/saturn-cam-apk/releases/latest",
+  "forceUpdate": false,
+  "changelog": [
+    "Rotasi otomatis gaya Timemark (sensor gerak)",
+    "Hasil foto & video otomatis tegak saat miring",
+    "Panduan isian nama petugas / personil",
+    "Kunci orientasi layar potret (MainActivity)"
+  ]
+}
