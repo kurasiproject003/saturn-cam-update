@@ -1,12 +1,12 @@
 {
-  "versionCode": 20,
-  "versionName": "v2.0.20 (V2 r20)",
+  "versionCode": 21,
+  "versionName": "v2.0.21 (V2 r21)",
   "downloadUrl": "https://github.com/kurasiproject003/saturn-cam-apk/releases/latest",
   "forceUpdate": false,
   "changelog": [
-    "Rotasi otomatis gaya Timemark (sensor gerak)",
-    "Hasil foto & video otomatis tegak saat miring",
-    "Panduan isian nama petugas / personil",
-    "Kunci orientasi layar potret (MainActivity)"
+    "Tampilan kamera Foto lebih luas (edge-to-edge) seperti mode Video",
+    "Hapus tombol orientasi manual (Portrait/Landscape) di Foto & Video",
+    "Tata letak tombol & dok bawah baru bergaya Timemark",
+    "Strip carousel mode Video | Foto yang bisa digeser (swipe) & diklik"
   ]
 }
