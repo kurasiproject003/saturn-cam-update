@@ -2,11 +2,9 @@
   "versionCode": 22,
   "versionName": "v2.0.22 (V2 r22)",
   "downloadUrl": "https://github.com/kurasiproject003/saturn-cam-update/releases/latest",
-  "forceUpdate": false,
   "changelog": [
-    "Tampilan kamera Foto lebih luas (edge-to-edge) seperti mode Video",
-    "Hapus tombol orientasi manual (Portrait/Landscape) di Foto & Video",
-    "Tata letak tombol & dok bawah baru bergaya Timemark",
-    "Strip carousel mode Video | Foto yang bisa digeser (swipe) & diklik"
+    "Transisi mulus (seamless) antar mode Foto ↔ Video tanpa kedip kembali ke halaman utama",
+    "Tambahan strip carousel geser/klik Video | Foto langsung di dalam mode Video",
+    "Pembersihan duplikat pengecek pembaruan otomatis (auto-update)"
   ]
 }
