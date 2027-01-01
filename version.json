@@ -1,10 +1,13 @@
 {
   "versionCode": 23,
-  "versionName": "v2.0.23 (V2 r23)",
+  "versionName": "v2.0.23",
+  "releaseDate": "2027-01-02",
   "downloadUrl": "https://github.com/kurasiproject003/saturn-cam-update/releases/latest",
   "changelog": [
-    "Transisi mulus (seamless) antar mode Foto ↔ Video tanpa kedip kembali ke halaman utama",
-    "Tambahan strip carousel geser/klik Video | Foto langsung di dalam mode Video",
-    "Pembersihan duplikat pengecek pembaruan otomatis (auto-update)"
+    "Integrasi karosel 4 mode (Laporan, Video, Foto, Absensi) tanpa kedip",
+    "Unified bottom dock polos transparan tanpa pola kotak-kotak PCB",
+    "Panel Absensi Masuk/Pulang dengan jam WIB real-time dan judul watermark otomatis",
+    "Overlay Laporan dengan filter tanggal/tipe/area serta ekspor Share WA, PDF, CSV, ZIP, dan KMZ offline",
+    "Pembersihan kode Google API key, perbaikan typo offline-db.js di sw.js, dan sinkronisasi cache r23"
   ]
 }
