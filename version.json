@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "v2.0.22 (V2 r22)",
+  "versionCode": 23,
+  "versionName": "v2.0.23 (V2 r23)",
   "downloadUrl": "https://github.com/kurasiproject003/saturn-cam-update/releases/latest",
   "changelog": [
     "Transisi mulus (seamless) antar mode Foto ↔ Video tanpa kedip kembali ke halaman utama",
