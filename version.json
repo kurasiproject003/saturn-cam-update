@@ -1,12 +1,15 @@
 {
-  "versionCode": 25,
-  "versionName": "v2.0.25",
+  "versionCode": 26,
+  "versionName": "v2.0.26",
   "releaseDate": "2027-01-02",
   "downloadUrl": "https://github.com/kurasiproject003/saturn-cam-update/releases/latest",
   "changelog": [
-    "Pembaruan SATURN CAM v2.0.25 (r25): sinkronisasi build, Service Worker, dan stabilitas aplikasi.",
+    "Pembaruan SATURN CAM v2.0.26 (r26): sinkronisasi build, Service Worker, dan stabilitas aplikasi.",
     "Perbaikan transisi kamera tanpa kedip saat berpindah mode Foto dan Video",
-    "Sinkronisasi versi aplikasi ke V2 r25 (2.0.25)",
+    "Sinkronisasi versi aplikasi ke V2 r26 (2.0.26)",
+    "Menyamakan tampilan mode Video dengan mode Foto (bar atas seragam, dropdown Area & Ket, serta penyesuaian posisi watermark agar tidak tertutup dock bawah)",
+    "Menghapus tombol pengaturan (ikon gerigi) di pojok kanan atas bar kamera",
+    "Mengaktifkan tombol Back bawaan HP untuk menutup kamera (seperti tombol ×) saat mode kamera aktif",
     "Pembaruan cache offline dan stabilitas aplikasi"
   ]
 }
