@@ -4,6 +4,7 @@
   "releaseDate": "2027-01-02",
   "downloadUrl": "https://github.com/kurasiproject003/saturn-cam-update/releases/latest",
   "changelog": [
+    "Pembaruan SATURN CAM v2.0.25 (r25): sinkronisasi build, Service Worker, dan stabilitas aplikasi.",
     "Perbaikan transisi kamera tanpa kedip saat berpindah mode Foto dan Video",
     "Sinkronisasi versi aplikasi ke V2 r25 (2.0.25)",
     "Pembaruan cache offline dan stabilitas aplikasi"
