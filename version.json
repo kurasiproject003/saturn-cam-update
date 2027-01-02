@@ -1,11 +1,11 @@
 {
-  "versionCode": 24,
-  "versionName": "v2.0.24",
+  "versionCode": 25,
+  "versionName": "v2.0.25",
   "releaseDate": "2027-01-02",
   "downloadUrl": "https://github.com/kurasiproject003/saturn-cam-update/releases/latest",
   "changelog": [
     "Perbaikan transisi kamera tanpa kedip saat berpindah mode Foto dan Video",
-    "Sinkronisasi versi aplikasi ke V2 r24 (2.0.24)",
+    "Sinkronisasi versi aplikasi ke V2 r25 (2.0.25)",
     "Pembaruan cache offline dan stabilitas aplikasi"
   ]
 }
